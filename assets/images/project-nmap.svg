@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Consolas, Menlo, monospace" font-size="20" fill="#d6d6d6" text-anchor="middle">
+<rect width="640" height="400" fill="#232325"/>
+<rect x="90" y="80" width="460" height="240" rx="12" fill="#1a1a1c" stroke="#5a5a5e" stroke-width="2"/>
+<circle cx="115" cy="103" r="6" fill="#ffdb70"/><circle cx="137" cy="103" r="6" fill="#5a5a5e"/><circle cx="159" cy="103" r="6" fill="#5a5a5e"/>
+<g text-anchor="start"><text x="120" y="160" fill="#ffdb70">$ ./nmap.sh</text><text x="120" y="200">target:</text><text x="120" y="235">scan type:</text><text x="120" y="270">port range:</text></g>
+</svg>

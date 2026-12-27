@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nakul Istam - Portfolio</title>
+  <meta name="description" content="Nakul Istam, software engineer in Bangalore working on C++ systems and backend development.">
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- style.css is the original vCard template; custom.css holds this site's changes -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/custom.css">
+</head>
+
+<body>
+  <main>
+
+    <aside class="sidebar" data-sidebar>
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <!-- To use a photo, add it to assets/images and change this src -->
+          <img src="./assets/images/avatar.svg" alt="Nakul Istam" width="80">
+        </figure>
+        <div class="info-content">
+          <h1 class="name">Nakul Istam</h1>
+          <p class="title">Software Engineer</p>
+        </div>
+        <button class="info_more-btn" data-sidebar-btn aria-label="Show contacts">
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+      </div>
+      <div class="sidebar-info_more">
+        <div class="separator"></div>
+        <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+                <a href="mailto:nakulistam7@gmail.com" class="contact-link">nakulistam7@gmail.com</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="logo-linkedin"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">LinkedIn</p>
+                <a href="https://www.linkedin.com/in/nakul-istam-198a89144/" class="contact-link" target="_blank" rel="noopener noreferrer">Nakul Istam</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="logo-github"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">GitHub</p>
+                <a href="https://github.com/Megatrone750" class="contact-link" target="_blank" rel="noopener noreferrer">Megatrone750</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="code-slash-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">LeetCode</p>
+                <a href="https://leetcode.com/u/nakulistam123/" class="contact-link" target="_blank" rel="noopener noreferrer">nakulistam123</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">Location</p>
+                <address>Bangalore, India</address>
+              </div>
+            </li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="main-content">
+
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item"><button class="navbar-link active" data-nav-link="about">About</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link="resume">Resume</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link="portfolio">Portfolio</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link="contact">Contact</button></li>
+        </ul>
+      </nav>
+
+      <article class="about active" data-page="about">
+        <header><h2 class="h2 article-title">About me</h2></header>
+        <section class="about-text">
+          <p>I'm a software engineer in Bangalore with more than two years of experience in C++ systems and backend development, along with hands-on work in Python and distributed systems.</p>
+          <p>At AMD (Infobell IT), I work on the C++ backend of a hardware validation platform that runs memory tests on lab machines. Before that, I wrote C++ software on QNX for wafer fabrication equipment at Lam Research.</p>
+          <p>My own projects go into the same areas: memory allocation, socket servers and TLS fingerprinting.</p>
+        </section>
+        <section class="service">
+          <h3 class="h3 service-title">What I work on</h3>
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box"><ion-icon name="hardware-chip-outline"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Systems programming</h4>
+                <p class="service-item-text">C and C++ on Linux and QNX: concurrency, shared-memory IPC and memory management.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box"><ion-icon name="server-outline"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Backend development</h4>
+                <p class="service-item-text">C++ and Python backends that run jobs on remote machines and report status live.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box"><ion-icon name="git-network-outline"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Networking and security</h4>
+                <p class="service-item-text">TCP/IP sockets, Linux network namespaces, TLS fingerprinting and Nmap.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box"><ion-icon name="construct-outline"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Build and automation</h4>
+                <p class="service-item-text">GitHub Actions pipelines, self-hosted runners and Docker-based builds.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <article class="resume" data-page="resume">
+        <header><h2 class="h2 article-title">Resume</h2></header>
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div>
+            <h3 class="h3">Experience</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Software Engineer</h4>
+              <p class="timeline-place">AMD (Infobell IT), Bangalore</p>
+              <span>Mar 2025 &ndash; Present</span>
+              <ul class="timeline-points">
+                <li>Developed a C++ orchestration backend for a React-based hardware validation platform, using the Memory Margining Tool (MMT) to run memory validation on lab machines.</li>
+                <li>Implemented MMT health checks, execution lifecycle management and status monitoring, with live updates over WebSockets and shared-memory IPC between backend processes.</li>
+                <li>Enabled users to register multiple test machines, manage validation configurations and set BIOS options, with logs collected in one place.</li>
+                <li>Wrote Python scripts that use SSH to run commands and collect logs across test machines managed through OpenBMC.</li>
+                <li>Set up GitHub Actions CI/CD pipelines and self-hosted runners on lab machines to automate builds and testing for customer releases.</li>
+                <li>Developed Docker-based build scripts that compile MMT-related tools and package release binaries for customers.</li>
+              </ul>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Software Engineer, Sr. I</h4>
+              <p class="timeline-place">Lam Research, Bangalore</p>
+              <span>Jul 2023 &ndash; Mar 2024</span>
+              <ul class="timeline-points">
+                <li>Developed C++ backend software on QNX for wafer fabrication equipment, exchanging commands and equipment status with a VM-hosted GUI over TCP/IP sockets.</li>
+                <li>Implemented shared-memory IPC between QNX backend processes to reduce data-copying overhead and improve the efficiency of runtime data exchange and equipment-control coordination.</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="school-outline"></ion-icon></div>
+            <h3 class="h3">Education</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">National Institute of Technology Karnataka, Surathkal</h4>
+              <p class="timeline-place">M.Tech in Computer Science</p>
+              <span>Sep 2021 &ndash; Jun 2023</span>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Government College of Engineering Amravati</h4>
+              <p class="timeline-place">B.Tech in Computer Science</p>
+              <span>Aug 2016 &ndash; Oct 2020</span>
+            </li>
+          </ol>
+        </section>
+        <section class="skill">
+          <h3 class="h3 skills-title">Technical skills</h3>
+          <ul class="skills-list content-card">
+            <li class="skills-item">
+              <h4 class="h5">Languages</h4>
+              <ul class="tag-list"><li>C</li><li>C++ (C++17/20)</li><li>Python</li><li>Bash</li><li>Java</li></ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5">System programming</h4>
+              <ul class="tag-list"><li>Linux</li><li>POSIX APIs</li><li>Multithreading</li><li>Concurrency</li><li>IPC</li><li>Memory management</li><li>Socket programming</li></ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5">Backend</h4>
+              <ul class="tag-list"><li>Python backend</li><li>REST API development</li><li>Distributed systems</li><li>Remote execution</li><li>Job scheduling</li></ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5">Networking</h4>
+              <ul class="tag-list"><li>TCP/IP</li><li>HTTP</li><li>REST APIs</li><li>Client-server architecture</li><li>Network debugging</li></ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5">Security and network tools</h4>
+              <ul class="tag-list"><li>Nmap</li><li>SSH</li><li>TLS/SSL</li><li>Wireshark</li></ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5">Containers and virtualization</h4>
+              <ul class="tag-list"><li>Docker</li><li>Kubernetes</li><li>Linux namespaces</li><li>QEMU/KVM</li></ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5">Systems and infrastructure</h4>
+              <ul class="tag-list"><li>Cloud infrastructure</li><li>OpenBMC</li><li>Redfish</li><li>IPMI/ipmitool</li><li>Linux administration</li></ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5">Build and development tools</h4>
+              <ul class="tag-list"><li>Git</li><li>CMake</li><li>Makefiles</li><li>GDB</li><li>GCC/Clang</li></ul>
+            </li>
+            <li class="skills-item">
+              <h4 class="h5">AI and developer tools</h4>
+              <ul class="tag-list"><li>Claude</li><li>Model Context Protocol (MCP)</li><li>AI-assisted development</li><li>LLM tool integration</li></ul>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <article class="portfolio" data-page="portfolio">
+        <header><h2 class="h2 article-title">Portfolio</h2></header>
+        <section class="projects">
+          <ul class="filter-list">
+            <li class="filter-item"><button class="active" data-filter-btn>All</button></li>
+            <li class="filter-item"><button data-filter-btn>Systems</button></li>
+            <li class="filter-item"><button data-filter-btn>Networking</button></li>
+            <li class="filter-item"><button data-filter-btn>Security</button></li>
+          </ul>
+          <div class="filter-select-box">
+            <button class="filter-select" data-select>
+              <div class="select-value" data-select-value>Select category</div>
+              <div class="select-icon"><ion-icon name="chevron-down"></ion-icon></div>
+            </button>
+            <ul class="select-list">
+              <li class="select-item"><button data-select-item>All</button></li>
+              <li class="select-item"><button data-select-item>Systems</button></li>
+              <li class="select-item"><button data-select-item>Networking</button></li>
+              <li class="select-item"><button data-select-item>Security</button></li>
+            </ul>
+          </div>
+          <ul class="project-list">
+            <li class="project-item active" data-filter-item data-category="security">
+              <a href="https://github.com/Megatrone750/Emulate-TLS-Fingerprinting-on-Network-Namespaces" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-tls.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="project-title">TLS Fingerprinting on Network Namespaces</h3>
+                <p class="project-category">Security &middot; Python, Shell</p>
+                <p class="project-text">Two isolated Linux hosts joined by two virtual routers. Captures a TLS handshake and computes JA3 and JA3S fingerprints, which can help spot malware traffic.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="systems">
+              <a href="https://github.com/Megatrone750/Memory-Allocator" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-memory.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="project-title">Memory Allocator</h3>
+                <p class="project-category">Systems &middot; C</p>
+                <p class="project-text">malloc, calloc, realloc and free built on sbrk(), with first-fit block reuse, 16-byte headers and pthread locking.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="networking">
+              <a href="https://github.com/Megatrone750/Multi-Threaded-Web-Server" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-server.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="project-title">Multi-Threaded Web Server</h3>
+                <p class="project-category">Networking &middot; Java</p>
+                <p class="project-text">The same Java socket server written three ways: single-threaded, one thread per client, and with a thread pool.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="security">
+              <a href="https://github.com/Megatrone750/Nmap-Script" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-nmap.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="project-title">Nmap Script</h3>
+                <p class="project-category">Security &middot; Bash</p>
+                <p class="project-text">A Bash helper that asks for a target, scan type and port range, then runs the matching Nmap scan.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="systems">
+              <a href="https://github.com/Megatrone750/Own_Redis" target="_blank" rel="noopener noreferrer">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-redis.svg" alt="" loading="lazy">
+                </figure>
+                <h3 class="project-title">Own Redis</h3>
+                <p class="project-category">Systems &middot; Planned</p>
+                <p class="project-text">A Redis-style data store written from scratch. The repository is set up; the code is still to come.</p>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <article class="contact" data-page="contact">
+        <header><h2 class="h2 article-title">Contact</h2></header>
+        <section class="about-text">
+          <p>The best way to reach me is by email or a message on LinkedIn. For questions about a project, open an issue on its GitHub repository.</p>
+          <ul class="contacts-list contact-page-list">
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+                <a href="mailto:nakulistam7@gmail.com" class="contact-link">nakulistam7@gmail.com</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="logo-linkedin"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">LinkedIn</p>
+                <a href="https://www.linkedin.com/in/nakul-istam-198a89144/" class="contact-link" target="_blank" rel="noopener noreferrer">Nakul Istam</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="logo-github"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">GitHub</p>
+                <a href="https://github.com/Megatrone750" class="contact-link" target="_blank" rel="noopener noreferrer">Megatrone750</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="code-slash-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">LeetCode</p>
+                <a href="https://leetcode.com/u/nakulistam123/" class="contact-link" target="_blank" rel="noopener noreferrer">nakulistam123</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+              <div class="contact-info">
+                <p class="contact-title">Location</p>
+                <address>Bangalore, India</address>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+    </div>
+  </main>
+
+  <script src="./assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

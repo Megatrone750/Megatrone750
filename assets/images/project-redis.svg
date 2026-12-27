@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Consolas, Menlo, monospace" font-size="20" fill="#d6d6d6" text-anchor="middle">
+<rect width="640" height="400" fill="#232325"/>
+<path d="M250 200H390" stroke="#ffdb70" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<rect x="90" y="160" width="160" height="80" rx="10" fill="#3a3526" stroke="#ffdb70" stroke-width="2"/><text x="170" y="207">key</text>
+<rect x="390" y="160" width="160" height="80" rx="10" fill="#2e2e31" stroke="#5a5a5e" stroke-width="2"/><text x="470" y="207">value</text>
+</svg>

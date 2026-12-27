@@ -1,0 +1,75 @@
+/* Changes on top of the vCard template (style.css) */
+
+.service-icon-box ion-icon {
+  display: block;
+  margin: auto;
+  font-size: 40px;
+  color: var(--orange-yellow-crayola);
+}
+
+.project-text {
+  margin: 6px 10px 0;
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tag-list li {
+  padding: 5px 12px;
+  border-radius: 8px;
+  background: var(--onyx);
+  color: var(--light-gray);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-300);
+}
+
+.skills-item:not(:last-child) { margin-bottom: 25px; }
+
+.contact-page-list { margin-top: 25px; }
+
+/* keep the full email visible in the narrow desktop sidebar */
+@media (min-width: 1250px) {
+  .sidebar .contact-link[href^="mailto:"] { font-size: 12px; }
+}
+
+.timeline-place {
+  color: var(--light-gray);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+}
+
+.timeline-points {
+  max-width: 700px;
+  margin-top: 8px;
+  padding-left: 18px;
+  color: var(--light-gray);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+}
+
+.timeline-points li {
+  display: list-item;
+  list-style: disc;
+}
+
+.timeline-points li:not(:last-child) { margin-bottom: 6px; }
+
+:is(a, button):focus-visible {
+  outline: 2px solid var(--orange-yellow-crayola);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

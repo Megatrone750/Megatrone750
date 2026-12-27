@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Consolas, Menlo, monospace" font-size="20" fill="#d6d6d6" text-anchor="middle">
+<rect width="640" height="400" fill="#232325"/>
+<path d="M180 110H280V200M180 200H460M180 290H280V200M370 200V110H460M370 200V290H460" stroke="#ffdb70" stroke-width="2" fill="none"/>
+<rect x="60" y="80" width="120" height="60" rx="10" fill="#2e2e31" stroke="#5a5a5e" stroke-width="2"/><text x="120" y="117">client</text>
+<rect x="60" y="170" width="120" height="60" rx="10" fill="#2e2e31" stroke="#5a5a5e" stroke-width="2"/><text x="120" y="207">client</text>
+<rect x="60" y="260" width="120" height="60" rx="10" fill="#2e2e31" stroke="#5a5a5e" stroke-width="2"/><text x="120" y="297">client</text>
+<rect x="255" y="165" width="130" height="70" rx="10" fill="#3a3526" stroke="#ffdb70" stroke-width="2"/><text x="320" y="207">:8010</text>
+<rect x="460" y="80" width="120" height="60" rx="10" fill="#2e2e31" stroke="#5a5a5e" stroke-width="2"/><text x="520" y="117">thread</text>
+<rect x="460" y="170" width="120" height="60" rx="10" fill="#2e2e31" stroke="#5a5a5e" stroke-width="2"/><text x="520" y="207">thread</text>
+<rect x="460" y="260" width="120" height="60" rx="10" fill="#2e2e31" stroke="#5a5a5e" stroke-width="2"/><text x="520" y="297">thread</text>
+</svg>
