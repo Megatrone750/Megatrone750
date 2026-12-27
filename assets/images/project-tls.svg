@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Consolas, Menlo, monospace" font-size="20" fill="#d6d6d6" text-anchor="middle">
+<rect width="640" height="400" fill="#232325"/>
+<path d="M130 160H510" stroke="#ffdb70" stroke-width="2" fill="none"/>
+<rect x="70" y="125" width="100" height="70" rx="10" fill="#3a3526" stroke="#ffdb70" stroke-width="2"/><text x="120" y="167">red</text>
+<rect x="205" y="125" width="100" height="70" rx="10" fill="#2e2e31" stroke="#5a5a5e" stroke-width="2"/><text x="255" y="167">r1</text>
+<rect x="335" y="125" width="100" height="70" rx="10" fill="#2e2e31" stroke="#5a5a5e" stroke-width="2"/><text x="385" y="167">r2</text>
+<rect x="470" y="125" width="100" height="70" rx="10" fill="#3a3526" stroke="#ffdb70" stroke-width="2"/><text x="520" y="167">blue</text>
+<path d="M320 160V250" stroke="#ffdb70" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<rect x="200" y="250" width="240" height="60" rx="10" fill="#3a3526" stroke="#ffdb70" stroke-width="2"/><text x="320" y="287">JA3 / JA3S</text>
+</svg>
